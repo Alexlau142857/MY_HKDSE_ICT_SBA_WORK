@@ -4,16 +4,9 @@
 
  ***TODO*** :
 
-* Use database (SQL) to store account data
-
-* Create Audit Log (log.txt)
-
-* Define Role Hierarchy (Admin, Moderator, User)
-
 * Encrypt a file, Decrypt a file, issue public key, issue private key
 
 * other...
-
 
  ---
    
