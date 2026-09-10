@@ -87,3 +87,11 @@
  > 2026.02.26
 
  - Debugging for c++14
+
+ ---
+
+ > 2026.09.11
+
+ - I am lazy I dont want to write blog
+
+ - Update a lot of things and delete all the useless function in the old code...
