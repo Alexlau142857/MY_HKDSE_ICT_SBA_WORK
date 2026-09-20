@@ -343,7 +343,7 @@ void showRules()
 void login()
 {
     clrscr();
-    cout << "SkyLink Flight Booking System" << endl
+    cout << "<<SkyLink Flight Booking System>>" << endl
          << endl;
     cout << "Tips:: If you would like to quit the system, just enter an empty ID." << endl
          << endl;
@@ -417,7 +417,7 @@ void login()
 void changePassword()
 {
     clrscr();
-    cout << "SkyLink Flight Booking System" << endl;
+    cout << "<<SkyLink Flight Booking System>>" << endl;
     cout << user.getId() << endl
          << endl;
     cout << "Change Password" << endl
@@ -505,7 +505,7 @@ void showCustomers()
 void addCustomer()
 {
     clrscr();
-    cout << "SkyLink Flight Booking System" << endl;
+    cout << "<<SkyLink Flight Booking System>>" << endl;
     cout << user.getId() << endl
          << endl;
     cout << "Add Customer" << endl
@@ -568,7 +568,7 @@ void addCustomer()
 void modifyCustomer()
 {
     clrscr();
-    cout << "SkyLink Flight Booking System" << endl;
+    cout << "<<SkyLink Flight Booking System>>" << endl;
     cout << user.getId() << endl
          << endl;
     cout << "Modify Customer" << endl
@@ -621,7 +621,7 @@ void modifyCustomer()
 void removeCustomer()
 {
     clrscr();
-    cout << "SkyLink Flight Booking System" << endl;
+    cout << "<<SkyLink Flight Booking System>>" << endl;
     cout << user.getId() << endl
          << endl;
     cout << "Remove Customer" << endl
@@ -671,7 +671,7 @@ void manageCustomers()
     while (state >= 0)
     {
         clrscr();
-        cout << "SkyLink Flight Booking System" << endl;
+        cout << "<<SkyLink Flight Booking System>>" << endl;
         cout << user.getId() << endl
              << endl;
         cout << "Manage Customers" << endl
@@ -722,7 +722,7 @@ void manageCustomers()
 void menu(ll &choice)
 {
     clrscr();
-    cout << "SkyLink Flight Booking System" << endl;
+    cout << "<<SkyLink Flight Booking System>>" << endl;
     cout << user.getId() << endl
          << endl;
     cout << "Please choose from the following:" << endl;
